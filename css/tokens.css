@@ -1,0 +1,43 @@
+/* Tokens visuais da PetVida */
+:root {
+  color-scheme: light;
+  --color-paper: #FFF9F6;
+  --color-white: #FFFFFF;
+  --color-forest: #514047;
+  --color-forest-soft: #A2576C;
+  --color-mint: #F8E9EC;
+  --color-mint-pale: #F8E9EC;
+  --color-action: #A85F75;
+  --color-action-hover: #8F4F63;
+  --color-orange: #C98798;
+  --color-ink: #514047;
+  --color-muted: #68585F;
+  --color-border: #E8C3CC;
+  --color-border-strong: #A85F75;
+  --color-input-hint: #68585F;
+  --color-warm-note: #F8E9EC;
+  --color-success-border: #A85F75;
+  --color-soft-white: #FFF9F6;
+  --color-link: #A2576C;
+  --color-error: #8A354C;
+  --color-error-bg: #F8E9EC;
+  --color-success-bg: #F8E9EC;
+  --font-heading: "Nunito", "Trebuchet MS", sans-serif;
+  --font-body: "Inter", Arial, sans-serif;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+  --radius-sm: 0.75rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 2rem;
+  --shadow-card: 0 16px 42px rgb(81 64 71 / 9%);
+  --shadow-button: 0 7px 18px rgb(81 64 71 / 12%);
+  --shadow-service: 0 7px 25px rgb(81 64 71 / 5%);
+  --shadow-floating: 0 6px 22px rgb(0 0 0 / 20%);
+  --color-header-glass: rgb(255 249 246 / 96%);
+  --color-footer-border: rgb(255 255 255 / 25%);
+  --content-width: 72rem;
+}

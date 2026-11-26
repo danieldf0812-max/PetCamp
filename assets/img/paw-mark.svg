@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Marca de patinha</title>
+  <g fill="#A85F75">
+    <ellipse cx="15" cy="23" rx="7" ry="9" transform="rotate(-22 15 23)"/>
+    <ellipse cx="29" cy="15" rx="7" ry="9" transform="rotate(-8 29 15)"/>
+    <ellipse cx="44" cy="18" rx="7" ry="9" transform="rotate(14 44 18)"/>
+    <ellipse cx="54" cy="30" rx="6" ry="8" transform="rotate(28 54 30)"/>
+    <path d="M32 28c-8 0-13 8-17 14-4 6-3 12 3 14 4 1 8-2 14-2s10 3 14 2c6-2 7-8 3-14-4-6-9-14-17-14z"/>
+  </g>
+  <path d="M32 49s-7-4.4-7-8.5a4 4 0 0 1 7-2.6 4 4 0 0 1 7 2.6c0 4.1-7 8.5-7 8.5Z" fill="#FFF9F6"/>
+</svg>
